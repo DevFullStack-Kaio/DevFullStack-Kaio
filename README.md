@@ -25,7 +25,7 @@ Projeto Full Stack com interface interativa inspirada em um abajur virtual. Ao a
 **Tecnologias:**  ![HTML](https://img.shields.io/badge/HTML-orange) ![CSS](https://img.shields.io/badge/CSS-blue) 
 
 ### 🧠 [Portfólio](https://github.com/DevFullStack-Kaio/portfolio_atualizado)
-Aplicação desenvolvida em que demonstro o objetivo atual, formação, cursos, idiomas, habilidades com hipelinks, alguns projetos, contato.
+Aplicação desenvolvida em que demonstro o objetivo atual, formação, cursos, idiomas, habilidades, projetos, contato.
 **Tecnologias:** ![HTML](https://img.shields.io/badge/HTML-orange) ![CSS](https://img.shields.io/badge/CSS-blue) 
 
 ### 🌍 [Geolocalização](https://github.com/DevFullStack-Kaio/GEOLOCALIZACAO)
@@ -34,11 +34,10 @@ Aplicação para auxiliar pequenos produtores a prever chuvas e estiagem.
 
 ### 🎬 [Movies SPA](https://github.com/DevFullStack-Kaio/movies_spa)
 Aplicação inspirada em plataformas de streaming como Netflix, em que há o banner do filme, e ao ser clicado mostra uma breve sinopse do filme.
-
 **Tecnologias:** ![React](https://img.shields.io/badge/React-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) ![SPA](https://img.shields.io/badge/SPA-green)
 
 ### 📊 [D3Eixos](https://github.com/DevFullStack-Kaio/D3EIXOS)
-Demonstração de uso de APIs e visualização de dados.  
+Projeto que demonstra o consumo de APIs e a visualização de dados. 
 **Tecnologias:** ![D3.js](https://img.shields.io/badge/D3.js-orange) ![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
 
 ### ⚛️ [My React App 01](https://github.com/DevFullStack-Kaio/my-react-app-01)
