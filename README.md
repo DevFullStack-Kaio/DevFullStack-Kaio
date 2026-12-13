@@ -15,12 +15,12 @@ Além dos meus projetos técnicos, mantenho uma curadoria de cursos e certifica�
 
 ## 🚀 Projetos em destaque
 
-###🧊 GELO OLAF — Aplicativo de Pedidos
+🧊 [GELO OLAF — Aplicativo de Pedidos]
 
 Projeto Full Stack desenvolvido para digitalizar o processo de pedidos de uma empresa de comercialização de gelo. Integra um aplicativo mobile para clientes, API REST e painel administrativo para gerenciamento de produtos, estoque, pedidos e entregas.
 **Tecnologias:** ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) ![React Native](https://img.shields.io/badge/React_Native-blue) ![Expo](https://img.shields.io/badge/Expo-black) ![Node.js](https://img.shields.io/badge/Node.js-green) ![Express](https://img.shields.io/badge/Express-gray) ![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen) ![Mongoose](https://img.shields.io/badge/Mongoose-red) ![Bootstrap](https://img.shields.io/badge/Bootstrap-purple) 
 
-###💡 Login Interativo — Login Lamp
+💡 [Login Interativo — Login Lamp](https://devfullstack-kaio.github.io/login-interativo-site/)
 Projeto Full Stack com interface interativa inspirada em um abajur virtual. Ao acionar a cordinha, a luminária acende e revela o formulário de login. Possui estrutura de backend para autenticação de usuários.
 **Tecnologias:**  ![HTML](https://img.shields.io/badge/HTML-orange) ![CSS](https://img.shields.io/badge/CSS-blue) 
 
